@@ -10,3 +10,9 @@ The goal of Test Result Summary Service (TRSS) Machine Learning Project is to su
 Currently: 
 * training data is collected manually, we need to change it into an automatic process with monitoring related GitHub repo issues real-time.
 * we process the training data with tf-idf (term frequency–inverse document frequency), the accuracy could be further improved with more advanced algorithms.
+
+
+
+***
+
+Lan Xia, Longyu Zhang, Sophia Guo and Shelley Lambert are mentors on this project.
