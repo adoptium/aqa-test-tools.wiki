@@ -1,6 +1,6 @@
 ## README for TRSS Machine Learning Project
 
-The goal of Test Result Summary Service (TRSS) Machine Learning Project is to suggest possible related GitHub issues when a nightly/weekly test fails.  It also serves as a preliminary trial to introduce MLOps into our system, as we consider other problems that we could potentially solve.
+The goal of Test Result Summary Service (TRSS) Machine Learning Project is to suggest possible related GitHub issues when a nightly/weekly test fails.  It also serves as a preliminary trial to introduce MLOps into our system, as we consider other problems that we could potentially solve (as discussed in this "[Learning About Deep Learning presentation](https://www.crowdcast.io/e/learning-about-deep)").
 
 * Both the ML training and deployment projects are implemented using Python 3 with [Anaconda](https://www.anaconda.com/).
 * ML model training project utilizes sklearn, tensorflow, numpy, pandas, and several other packages to process data and train the model.
