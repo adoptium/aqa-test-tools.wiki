@@ -1,8 +1,7 @@
 
-![TRSS Mind Map for 2021 Features](https://drive.google.com/file/d/1oJr9GglQpnWh3pHIT0vrllF5RLKjGjeI/view?usp=sharing)
 
 
-
+![TRSS Mind Map for 2021 Features](https://user-images.githubusercontent.com/2836948/111875335-9c349900-896f-11eb-856f-6901517e3623.jpg)
 
 
 
