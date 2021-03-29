@@ -1,5 +1,15 @@
 ## README for TRSS Machine Learning Project
 
+(Codename ‘Deep AQAtik’)
+
+This idea builds on some prototype work contributed to the Adoptium/AQAvit project for matching fresh test failures with existing open/reported issues.  This work can be broken down into manageable pieces.  The first part is to find a best fitting ‘list of open issues’ that matches a test failure - take our existing code that is using a particular model and try the same approach but varying the model to measure which models gives the most accurate matches with existing issues.  This can be fairly open-ended work, but we will also engage the larger community at the project for input as well as involve the students in additional learning and research as well as consultation with data scientists.
+
+After some experimentation with this, and having used the contents of various repositories (through queries to Github API to search through issues), the second piece can be to extrapolate this approach to an extended search through other content sources.
+
+Matching possible issues could be extended beyond looking in github/JBS, to look for reported issues in StackOverFlow etc.
+
+---------
+
 The goal of Test Result Summary Service (TRSS) Machine Learning Project is to suggest possible related GitHub issues when a nightly/weekly test fails.  It also serves as a preliminary trial to introduce MLOps into our system, as we consider other problems that we could potentially solve (as discussed in this "[Learning About Deep Learning presentation](https://www.crowdcast.io/e/learning-about-deep)").
 
 * Both the ML training and deployment projects are implemented using Python 3 with [Anaconda](https://www.anaconda.com/).
