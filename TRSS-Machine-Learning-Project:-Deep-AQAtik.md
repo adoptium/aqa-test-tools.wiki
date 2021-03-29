@@ -5,7 +5,7 @@ The goal of Test Result Summary Service (TRSS) Machine Learning Project is to su
 * Both the ML training and deployment projects are implemented using Python 3 with [Anaconda](https://www.anaconda.com/).
 * ML model training project utilizes sklearn, tensorflow, numpy, pandas, and several other packages to process data and train the model.
 * ML deployment project deploys the model saved from ML training project with Python [Flask](https://flask.palletsprojects.com/). 
-* [TRSS](https://trss.adoptopenjdk.net/) communicates with ML deployment server through RESTful API, and the ML deployment server may need to be set up for internal and external TRSS separately.
+* [TRSS](https://trss.adoptopenjdk.net/) code lives in this [aqa-test-tools repository](https://github.com/adoptium/aqa-test-tools) and communicates with ML deployment server through RESTful API, and the ML deployment server may need to be set up for internal and external TRSS separately.
 
 It will be useful for you to familiarize yourself with some or all of the tools listed above.
 
