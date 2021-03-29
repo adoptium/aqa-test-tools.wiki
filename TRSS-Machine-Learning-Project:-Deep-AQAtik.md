@@ -7,6 +7,8 @@ The goal of Test Result Summary Service (TRSS) Machine Learning Project is to su
 * ML deployment project deploys the model saved from ML training project with Python [Flask](https://flask.palletsprojects.com/). 
 * [TRSS](https://trss.adoptopenjdk.net/) communicates with ML deployment server through RESTful API, and the ML deployment server may need to be set up for internal and external TRSS separately.
 
+It will be useful for you to familiarize yourself with some or all of the tools listed above.
+
 Currently: 
 * training data is collected manually, we need to change it into an automatic process with monitoring related GitHub repo issues real-time.
 * we process the training data with tf-idf (term frequency–inverse document frequency), the accuracy could be further improved with more advanced algorithms.
