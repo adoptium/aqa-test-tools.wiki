@@ -27,4 +27,5 @@ Currently:
 
 ***
 
+Asjad Khan, Avishree Khare are interns on this project.
 Lan Xia, Longyu Zhang, Sophia Guo and Shelley Lambert are mentors on this project.
