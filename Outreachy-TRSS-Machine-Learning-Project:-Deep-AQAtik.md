@@ -27,6 +27,6 @@ Currently:
 
 ***
 
-Asjad Khan and Avishree Khare are interns on this project.
+Asjad Khan and Avishree Khare were interns on this project in its initial phases as part of an Outreachy term in 2021.  Much work remains and we will continue this project as resources and people become available.
 
 Lan Xia, Longyu Zhang, Sophia Guo and Shelley Lambert are mentors on this project.
